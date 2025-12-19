@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>MyBalance</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="header-content">
+          <div class="logo">MyBalance</div>
+          <div class="date" id="current-date">--</div>
+        </div>
+      </header>
+      <main>
+        <div class="left-column">
+          
+          <div class="card balance">
+            <div class="balance-title">Current Balance</div>
+            <div class="balance-amount" id="balance">$0.00</div>
+          </div>
+
+          <div class="card transaction-input">
+            <div class="input-group">
+              <label for="amount">Transaction Amount</label>
+              <input
+                type="number"
+                id="amount"
+                min="0"
+                step="10"
+                placeholder="Enter amount"
+              />
+            </div>
+            <div class="button-group">
+                <button class="deposit-btn" id="deposit-btn">Deposit</button>
+                <button class="withdraw-btn" id="withdraw-btn">Withdraw</button>
+            </div>
+          </div>
+        </div>
+        <div class="right-column">
+            <div class="card">
+               
+                 <div class="chart-container">
+                    <canvas id="balance-chart"></canvas>
+                 </div>
+                
+                  <div class="transaction-history" id="transaction-history">
+                 
+                  </div>
+            </div>
+        </div>
+      </main>
+    </div>
+   
+    <div id="error-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="error-icon">&#9888;</div>
+            <p id="error-message"></p>
+            <button id="dismiss-btn">Dismiss</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.0/chart.min.js" integrity="sha512-TW5s0IT/IppJtu76UbysrBH9Hy/5X41OTAbQuffZFU6lQ1rdcLHzpU5BzVvr/YFykoiMYZVWlr/PX1mDcfM9Qg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
+
